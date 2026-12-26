@@ -1,0 +1,46 @@
+{
+    "name": "gsplat",
+    "version": "1.0.0",
+    "description": "3D Gaussian splat viewer (SPZ, .splat, PLY)",
+    "filters": [
+        "gsplatdec"
+    ],
+    "help": "This filter draws 3D Gaussian splats, the captures of real places and objects, as a picture of 1024 x 768 pixels: SPZ (versions 1 to 4), .splat, and PLY, as the original code writes it or packed by PlayCanvas. The point of view is fixed: on the bulk of the splats, from the front, to the right and above.",
+    "support": [
+        "image"
+    ],
+    "formats": [
+        "Gaussian splatting"
+    ],
+    "sources": "https://bevara.ddns.net/sources/gsplat.accessor",
+    "filter_source": {
+        "gsplatdec": "dec_gsplat.c"
+    },
+    "extension": {
+        "spz": "img",
+        "splat": "img"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17"
+    ],
+    "patents": {
+        "status": "under-review",
+        "note": "SPZ is an open format of Niantic (MIT); .splat and the PLY of splats have no owner. The original training code (Inria, MPII) has a non-commercial licence: none of it is used here",
+        "checked": "2026-12-26"
+    }
+}
